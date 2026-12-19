@@ -1,6 +1,6 @@
 {
   "repo": "notifier-service",
-  "branch": "main",
+  "branch": "master",
   "coverage_pct": 80.0,
   "lines_to_cover": 20,
   "uncovered_lines": 4,
