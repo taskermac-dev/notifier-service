@@ -1,5 +1,5 @@
 {
-  "name": "demo-node-mocks-main",
+  "name": "notifier-service",
   "version": "1.0.0",
   "private": true,
   "scripts": {

@@ -1,4 +1,4 @@
-# demo-node-mocks-main
+# notifier-service
 
 A Node/Jest app whose **manual mocks and entry point are scanned as source at 0%**:
 
